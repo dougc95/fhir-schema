@@ -118,6 +118,10 @@ Two rules to know: `eqeqeq` is set to `smart` (so `==`/`!=` are allowed against 
 
 ## Where to go next
 
-- [Schema](../../book/src/reference/schema.md) and [Element](../../book/src/reference/element.md) — the full schema format (`type`, `array`, `elements`, `required`, `excluded`, `choices`, `base`, …).
-- [Validation Algorithm](../../book/src/reference/validation.md) — how schema sets are assembled (`base`/`type` layering, dynamic `Resource` resolution) and the complete list of error types.
-- [Slicing](../../book/src/reference/slicing.md) and [Extensions](../../book/src/reference/extensions.md) — slice matching, `slice-cardinality`, and how `extensions` compile into slicing on the `extension` element.
+- [Schema Format Reference](./schema-format.md) — the full schema-level and element-level keyword reference (`type`, `array`, `elements`, `required`, `excluded`, `choices`, `base`, …), grounded in fixture examples.
+- [Validation API & Error Model](./validation-api.md) — how schema sets are assembled (`base`/`type` layering, dynamic `Resource` resolution) and the complete list of error types.
+- [Arrays & Choice Types](./arrays-and-choices.md) — first-class cardinality and `value[x]` choices in depth.
+- [Slicing & Extensions](./slicing-and-extensions.md) — slice matching, `slice-cardinality`, and how `extensions` compile into slicing on the `extension` element.
+- [Testing & the Conformance Suite](./testing-and-conformance.md) — how to read and extend the `tests/*.json` fixtures used above.
+
+For the underlying spec-level reference behind any of these pages, see [Schema](../../book/src/reference/schema.md), [Element](../../book/src/reference/element.md), and [Validation Algorithm](../../book/src/reference/validation.md) in `book/`.
